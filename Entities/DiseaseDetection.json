@@ -1,0 +1,57 @@
+{
+  "name": "DiseaseDetection",
+  "type": "object",
+  "properties": {
+    "image_url": {
+      "type": "string",
+      "description": "URL of uploaded crop image"
+    },
+    "crop_type": {
+      "type": "string",
+      "description": "Type of crop in image"
+    },
+    "detected_disease": {
+      "type": "string",
+      "description": "Identified disease name"
+    },
+    "confidence_score": {
+      "type": "number",
+      "description": "Detection confidence percentage"
+    },
+    "severity": {
+      "type": "string",
+      "enum": [
+        "mild",
+        "moderate",
+        "severe"
+      ]
+    },
+    "treatment_suggestions": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "description": "List of treatment recommendations"
+    },
+    "prevention_tips": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "description": "Prevention measures"
+    },
+    "detection_date": {
+      "type": "string",
+      "format": "date"
+    }
+  },
+  "required": [],
+  "rls": {
+    "read": {
+      "created_by": "{{user.email}}"
+    },
+    "write": {
+      "created_by": "{{user.email}}"
+    }
+  }
+}

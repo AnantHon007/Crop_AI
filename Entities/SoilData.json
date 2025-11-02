@@ -1,0 +1,47 @@
+{
+  "name": "SoilData",
+  "type": "object",
+  "properties": {
+    "ph_level": {
+      "type": "number",
+      "description": "Soil pH level"
+    },
+    "nitrogen": {
+      "type": "number",
+      "description": "Nitrogen content in mg/kg"
+    },
+    "phosphorus": {
+      "type": "number",
+      "description": "Phosphorus content in mg/kg"
+    },
+    "potassium": {
+      "type": "number",
+      "description": "Potassium content in mg/kg"
+    },
+    "organic_matter": {
+      "type": "number",
+      "description": "Organic matter percentage"
+    },
+    "moisture": {
+      "type": "number",
+      "description": "Soil moisture percentage"
+    },
+    "temperature": {
+      "type": "number",
+      "description": "Soil temperature in Celsius"
+    },
+    "test_date": {
+      "type": "string",
+      "format": "date"
+    }
+  },
+  "required": [],
+  "rls": {
+    "read": {
+      "created_by": "{{user.email}}"
+    },
+    "write": {
+      "created_by": "{{user.email}}"
+    }
+  }
+}

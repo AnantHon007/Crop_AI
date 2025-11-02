@@ -1,0 +1,53 @@
+{
+  "name": "MarketData",
+  "type": "object",
+  "properties": {
+    "crop_name": {
+      "type": "string",
+      "description": "Crop name"
+    },
+    "current_price": {
+      "type": "number",
+      "description": "Current market price per quintal"
+    },
+    "price_trend": {
+      "type": "string",
+      "enum": [
+        "rising",
+        "falling",
+        "stable"
+      ]
+    },
+    "demand_level": {
+      "type": "string",
+      "enum": [
+        "low",
+        "medium",
+        "high"
+      ]
+    },
+    "market_location": {
+      "type": "string",
+      "description": "Market/mandi name"
+    },
+    "price_forecast": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "month": {
+            "type": "string"
+          },
+          "predicted_price": {
+            "type": "number"
+          }
+        }
+      }
+    },
+    "last_updated": {
+      "type": "string",
+      "format": "date"
+    }
+  },
+  "required": []
+}

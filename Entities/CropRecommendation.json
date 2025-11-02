@@ -1,0 +1,59 @@
+{
+  "name": "CropRecommendation",
+  "type": "object",
+  "properties": {
+    "crop_name": {
+      "type": "string",
+      "description": "Recommended crop name"
+    },
+    "suitability_score": {
+      "type": "number",
+      "description": "Suitability score out of 100"
+    },
+    "expected_yield": {
+      "type": "number",
+      "description": "Expected yield per acre"
+    },
+    "estimated_profit": {
+      "type": "number",
+      "description": "Estimated profit in rupees"
+    },
+    "growing_season": {
+      "type": "string",
+      "description": "Optimal growing season"
+    },
+    "water_requirement": {
+      "type": "string",
+      "enum": [
+        "low",
+        "medium",
+        "high"
+      ]
+    },
+    "market_demand": {
+      "type": "string",
+      "enum": [
+        "low",
+        "medium",
+        "high"
+      ]
+    },
+    "ai_reasoning": {
+      "type": "string",
+      "description": "AI explanation for recommendation"
+    },
+    "recommended_date": {
+      "type": "string",
+      "format": "date"
+    }
+  },
+  "required": [],
+  "rls": {
+    "read": {
+      "created_by": "{{user.email}}"
+    },
+    "write": {
+      "created_by": "{{user.email}}"
+    }
+  }
+}
